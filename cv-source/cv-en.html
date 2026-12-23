@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zhizhi Yu · Curriculum Vitae</title>
+<style>
+@page{size:A4;margin:15mm 17mm}
+*{box-sizing:border-box}
+:root{--ink:#1d3043;--muted:#4a6172;--blue:#2c6486;--line:#cddde6}
+html{font:14px/1.43 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC",sans-serif;color:var(--ink);background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0}
+main{max-width:176mm;margin:auto}
+a{text-decoration:none;color:var(--blue)}
+a:hover{text-decoration:underline}
+h1,h2,p,h3,ul{margin:0;padding:0}
+h1,h2,.alternate{font-family:Georgia,"Songti SC","STSong",serif;font-weight:400}
+h1{font-size:44px;line-height:1.15;letter-spacing:-1px}
+:lang(zh-Hans) h1{letter-spacing:1px}
+.alternate{margin-left:.42em;color:var(--muted);font-size:24px;letter-spacing:0}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;margin:11px 0 12px;border-bottom:1.5px solid var(--blue);padding-bottom:12px;font-size:13px}
+.intro{font-family:Georgia,"Songti SC",serif;font-size:16.2px;line-height:1.5;color:#30495e}
+section{margin-top:25px}
+html[lang=zh-Hans] section{margin-top:29px}
+h2{display:flex;gap:14px;align-items:center;font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:13px;break-after:avoid}
+:lang(zh-Hans) h2{font-size:20px;letter-spacing:1px;font-weight:600}
+h2:after{content:"";height:1px;background:var(--line);flex:1}
+article,li{break-inside:avoid}
+article+article{margin-top:14px}
+h3,.award{font-size:14px;line-height:1.4;font-weight:600}
+.stamp{float:right;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:400;font-size:13px;line-height:1.55;padding-left:12px}
+article p{color:var(--muted);margin-top:1px}
+.papers h3{font-size:14px;text-wrap:pretty}
+.papers h3 a{color:var(--ink)}
+.papers p{font-size:13.5px;line-height:1.48}
+cite{font-style:normal;color:var(--blue)}
+.papers strong{color:var(--ink);font-weight:600}
+ul{list-style:none}
+li+li{margin-top:9px}
+.projects li{display:grid;grid-template-columns:137px 1fr;gap:4px;color:var(--muted);align-items:baseline}
+.projects a{font-weight:600}
+.award{font-weight:500}
+.award span:not(.stamp){font-weight:600;color:var(--blue);display:inline-block;min-width:100px}
+@media screen{body{padding:clamp(16px,5vw,48px) 6vw}}
+@media screen and (max-width:700px){.stamp{display:block;float:none;padding:0;font-size:12px}.projects li{display:block}.projects a{display:block}h1{font-size:36px}.alternate{font-size:21px}nav{flex-direction:column}article+article{margin-top:15px}.intro{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Zhizhi Yu <span class="alternate">俞治郅</span></h1>
+<nav aria-label="Contact">
+<a href="mailto:yuzz@hdu.edu.cn">yuzz@hdu.edu.cn</a>
+<a href="https://github.com/Valdemar-Yu">github.com/Valdemar-Yu</a>
+<a href="https://orcid.org/0009-0004-6904-3217">ORCID 0009-0004-6904-3217</a>
+</nav>
+<p class="intro">I study how multimodal models use limited memory to track events in live video and audio, retain evidence and decide when to respond.</p>
+</header>
+<section>
+<h2>Education</h2>
+<article>
+<h3><span class="stamp">Sep 2026 – present</span>Hangzhou Dianzi University</h3>
+<p>Ph.D. student in Computer Science and Technology, advised by Prof. Zhou Yu</p>
+<p>Research on streaming video understanding and real-time multimodal interaction</p>
+</article>
+<article>
+<h3><span class="stamp">Sep 2023 – Jun 2026</span>Hebei University of Engineering</h3>
+<p>Master’s degree in Computer Science and Technology, advised by Prof. Di Wu</p>
+<p>Research on response generation in task-oriented dialogue and in-context learning</p>
+</article>
+</section>
+<section class="papers">
+<h2>Selected publications</h2>
+<article lang="en">
+<h3><span class="stamp">2026</span><a href="https://doi.org/10.1109/TNNLS.2026.3659341">Dual-Teacher and Dual-Prompt Pool for Few-Shot Dialog State Tracking</a></h3>
+<p>Di Wu, Yuheng Li, <strong>Zhizhi Yu</strong></p>
+<p><cite>IEEE Transactions on Neural Networks and Learning Systems</cite>, 37(9), 4106–4120</p>
+</article>
+<article lang="en">
+<h3><span class="stamp">2025</span><a href="https://aclanthology.org/2025.findings-emnlp.624/">CaTER: A Framework for Context-aware Topology Entity Retrieval Contrastive Learning in End-to-End Task-Oriented Dialogue Systems</a></h3>
+<p>Di Wu, <strong>Zhizhi Yu</strong></p>
+<p><cite>Findings of the Association for Computational Linguistics: EMNLP 2025</cite>, 11633–11648</p>
+</article>
+<article lang="en">
+<h3><span class="stamp">2025</span><a href="https://doi.org/10.1007/978-981-96-9994-0_15">CAT-CPR-TOD: A Framework for Context-Aware Training with Clue-Guided Prompt Reasoning in Task-Oriented Dialogue</a></h3>
+<p>Di Wu, <strong>Zhizhi Yu</strong>, Yuheng Li</p>
+<p><cite>International Conference on Intelligent Computing (ICIC)</cite>, 174–185</p>
+</article>
+</section>
+<section class="projects">
+<h2>Open-source projects</h2>
+<ul>
+<li><a href="https://github.com/Valdemar-Yu/Baton">Baton</a><span>Coordinates planning, coding and review across agents.</span></li>
+<li><a href="https://github.com/Valdemar-Yu/harnesshop">HarnessHop</a><span>Transfers coding sessions across tools while preserving call history.</span></li>
+<li><a href="https://github.com/Valdemar-Yu/mil-paper-advisor">MIL Paper Advisor</a><span>Supports experiment design, manuscript review and figure design.</span></li>
+</ul>
+</section>
+<section>
+<h2>Kaggle medals</h2>
+<ul>
+<li class="award"><span class="stamp">2024</span><span>Bronze</span> LLM – Detect AI Generated Text <small>　384 / 4,358</small></li>
+<li class="award"><span class="stamp">2023</span><span>Silver</span> LLM Science Exam <small>　127 / 2,664</small></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
